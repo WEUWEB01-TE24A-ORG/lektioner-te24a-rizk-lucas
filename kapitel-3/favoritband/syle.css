@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Marck+Script&family=Racing+Sans+One&display=swap');
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+body, h1, h2, h3, h4, h5, h6, p, ul {
+    margin: 0;
+    padding: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+/* }Sidans utseende */
+Body{
+    background-color: #273ca1;
+      font-family: "Racing Sans One", sans-serif;
+}
+Kontainer{
+    background-color: #9b7ac4;
+    width: 800px;
+margin: auto;
+padding: 30px;
+}
+/* Sidhuvudets utseende */
+header{
+h1{
+    font-family: "Racing Sans One", sans-serif;
+    font-size: 60px;
+    text-align: center;
+}
+nav{
+    text-align: center;
+}
+a{
+    background-color: #943737;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    max-width: 100px;
+}
+a:hover{
+    background-color: #e069dc;
+}
+}
